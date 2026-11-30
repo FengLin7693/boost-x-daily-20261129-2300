@@ -1,9 +1,14 @@
-import { copyFileSync, mkdirSync } from 'node:fs'
-import { join } from 'node:path'
+// Copy the post list into the output directory.
+import { copyFileSync, mkdirSync } from 'node:fs';
+import { join } from 'node:path';
 
-const repository = process.env.MAKEFUN_BOT_DIR ?? '/bot'
-const output = process.env.MAKEFUN_OUTPUT_DIR ?? '/output'
-const manifest = 'POSTS.json'
+const botDir = process.env.MAKEFUN_BOT_DIR ?? '/bot';
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
-mkdirSync(output, { recursive: true })
-copyFileSync(join(repository, manifest), join(output, manifest))
+try {
+  mkdirSync(outputDir, { recursive: true });
+  copyFileSync(join(botDir, 'POSTS.json'), join(outputDir, 'POSTS.json'));
+} catch (error) {
+  console.error('Failed to copy POSTS.json:', error);
+  process.exitCode = 1;
+}
