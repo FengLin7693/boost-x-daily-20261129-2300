@@ -1,5 +1,9 @@
 # Boost make.fun's newest posts on X
 
+[![make.fun · boost-x-daily-20261129-2300](https://make.fun/badge/boost-x-daily-20261129-2300.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
+[![rank](https://make.fun/badge/boost-x-daily-20261129-2300/FengLin7693/boost-x-daily-20261129-2300/rank.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
+[![reward](https://make.fun/badge/boost-x-daily-20261129-2300/FengLin7693/boost-x-daily-20261129-2300/reward.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
+
 $121 across 50 places. Deadline December 1, 2026 at 12:00 Beijing time (UTC+8). [Bounty](https://make.fun/bounty/boost-x-daily-20261129-2300)
 
 ## Phone posting
