@@ -1,8 +1,8 @@
 {
   "posts": [
-    "https://x.com/<feng-x-handle>/status/<quote-1-id>",
-    "https://x.com/<feng-x-handle>/status/<quote-2-id>",
-    "https://x.com/<feng-x-handle>/status/<quote-3-id>",
-    "https://x.com/<feng-x-handle>/status/<quote-4-id>"
+    {"url": "https://x.com/fengling9tx/status/2127406271691358250"},
+    {"url": "https://x.com/fengling9tx/status/2127406565003042838"},
+    {"url": "https://x.com/fengling9tx/status/2127406799146074197"},
+    {"url": "https://x.com/fengling9tx/status/2127406668199661998"}
   ]
 }
